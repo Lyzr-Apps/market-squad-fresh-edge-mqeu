@@ -1,0 +1,24 @@
+{
+  "agent_name": "blog_production_manager",
+  "agent_id": "69a035cff8abd4bd5d76b5e6",
+  "description": "Orchestrates the blog production pipeline by coordinating research and writing sub-agents to produce high-quality B2B SaaS blog posts",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "title": "string",
+    "meta_description": "string",
+    "target_keywords": "string",
+    "word_count": "string",
+    "blog_content": "string",
+    "research_summary": "string"
+  },
+  "example_response": {
+    "title": "sample string",
+    "meta_description": "sample string",
+    "target_keywords": "sample string",
+    "word_count": "sample string",
+    "blog_content": "sample string",
+    "research_summary": "sample string"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "agent_name": "blog_writer_sub_agent",
+  "agent_id": "69a035a71f0ef70130dc0688",
+  "description": "Writes polished, SEO-optimized blog posts for B2B SaaS brands using research data",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "title": "string",
+    "meta_description": "string",
+    "target_keywords": "string",
+    "word_count": "string",
+    "blog_content": "string"
+  },
+  "example_response": {
+    "title": "sample string",
+    "meta_description": "sample string",
+    "target_keywords": "sample string",
+    "word_count": "sample string",
+    "blog_content": "sample string"
+  }
+}

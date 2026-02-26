@@ -1,0 +1,31 @@
+{
+  "agent_name": "brand_graphic_agent",
+  "agent_id": "69a035d0ad0e3e516efdf612",
+  "description": "Generates on-brand marketing visuals including blog headers, social media banners, and promotional graphics for B2B SaaS brands",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "has_image_output": true,
+  "image_output_config": {
+    "model": "dall-e-3",
+    "credential_id": "lyzr_openai"
+  },
+  "response_schema": {
+    "design_notes": "string",
+    "usage_recommendations": "string",
+    "design_description": "string"
+  },
+  "example_response": {
+    "design_notes": "sample string",
+    "usage_recommendations": "sample string",
+    "design_description": "sample string"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}

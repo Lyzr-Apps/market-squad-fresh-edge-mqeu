@@ -1,0 +1,22 @@
+{
+  "agent_name": "research_sub_agent",
+  "agent_id": "69a035a6c6a798eabfb32aa8",
+  "description": "Conducts web research for blog topics, gathers data, statistics, and competitive insights for B2B SaaS content",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "key_findings": "string",
+    "statistics_and_data": "string",
+    "competitor_insights": "string",
+    "recommended_angles": "string",
+    "sources": "string"
+  },
+  "example_response": {
+    "key_findings": "sample string",
+    "statistics_and_data": "sample string",
+    "competitor_insights": "sample string",
+    "recommended_angles": "sample string",
+    "sources": "sample string"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "agent_name": "seo_analyst_agent",
+  "agent_id": "69a035cf3dc260b752bd75ab",
+  "description": "Analyzes content for SEO optimization, keyword gaps, and competitive positioning for B2B SaaS brands",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "seo_score": "string",
+    "keyword_analysis": "string",
+    "content_structure_review": "string",
+    "competitive_gaps": "string",
+    "recommendations": "string",
+    "related_keywords": "string"
+  },
+  "example_response": {
+    "seo_score": "sample string",
+    "keyword_analysis": "sample string",
+    "content_structure_review": "sample string",
+    "competitive_gaps": "sample string",
+    "recommendations": "sample string",
+    "related_keywords": "sample string"
+  }
+}

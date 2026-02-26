@@ -1,0 +1,61 @@
+{
+  "agents": {
+    "research_sub_agent": {
+      "agent_id": "69a035a6c6a798eabfb32aa8",
+      "type": "sub_agent",
+      "provider": "OpenAI",
+      "model": "gpt-4o",
+      "temperature": 0.4,
+      "top_p": 0.9
+    },
+    "blog_writer_sub_agent": {
+      "agent_id": "69a035a71f0ef70130dc0688",
+      "type": "sub_agent",
+      "provider": "OpenAI",
+      "model": "gpt-4o",
+      "temperature": 0.6,
+      "top_p": 0.9
+    },
+    "blog_production_manager": {
+      "agent_id": "69a035cff8abd4bd5d76b5e6",
+      "type": "manager",
+      "provider": "OpenAI",
+      "model": "gpt-4o",
+      "temperature": 0.3,
+      "top_p": 0.9,
+      "managed_agents": [
+        "69a035a6c6a798eabfb32aa8",
+        "69a035a71f0ef70130dc0688"
+      ]
+    },
+    "social_content_agent": {
+      "agent_id": "69a035cfc6a798eabfb32aaf",
+      "type": "independent",
+      "provider": "OpenAI",
+      "model": "gpt-4o",
+      "temperature": 0.7,
+      "top_p": 0.9
+    },
+    "seo_analyst_agent": {
+      "agent_id": "69a035cf3dc260b752bd75ab",
+      "type": "independent",
+      "provider": "OpenAI",
+      "model": "gpt-4o",
+      "temperature": 0.3,
+      "top_p": 0.9
+    },
+    "brand_graphic_agent": {
+      "agent_id": "69a035d0ad0e3e516efdf612",
+      "type": "independent",
+      "provider": "OpenAI",
+      "model": "gpt-4o",
+      "temperature": 0.7,
+      "top_p": 0.9,
+      "has_image_output": true,
+      "image_output_config": {
+        "model": "dall-e-3",
+        "credential_id": "lyzr_openai"
+      }
+    }
+  }
+}

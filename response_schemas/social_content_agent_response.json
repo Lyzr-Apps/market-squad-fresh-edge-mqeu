@@ -1,0 +1,24 @@
+{
+  "agent_name": "social_content_agent",
+  "agent_id": "69a035cfc6a798eabfb32aaf",
+  "description": "Creates platform-specific social media content for LinkedIn, Twitter/X, and other channels from briefs or existing blog content",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "linkedin_post": "string",
+    "linkedin_hashtags": "string",
+    "twitter_thread": "string",
+    "twitter_hashtags": "string",
+    "content_calendar_suggestion": "string",
+    "engagement_tips": "string"
+  },
+  "example_response": {
+    "linkedin_post": "sample string",
+    "linkedin_hashtags": "sample string",
+    "twitter_thread": "sample string",
+    "twitter_hashtags": "sample string",
+    "content_calendar_suggestion": "sample string",
+    "engagement_tips": "sample string"
+  }
+}
